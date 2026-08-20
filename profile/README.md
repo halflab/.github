@@ -22,25 +22,6 @@ work is about closing that gap with neural networks, and validating to what
 extent measures — from regional volumes to brain networks — agree across field
 strengths.
 
-**What we work on**
+## Find out more about us and our work at [**halflab.github.io**](https://halflab.github.io)
 
-- **Data acquisition** — scanning patients and healthy participants at high and
-  low field, including repeat sessions, so scanner effects can be separated
-  from real differences between people
-- **Neural networks** — super-resolution and image translation, abnormality
-  detection, and foundation models for ultra-low-field MRI
-- **Brain networks** — network organisation, what it adds over simpler
-  phenotypes, and whether it survives the move to low field
-
-**Where the work happens**
-
-HYPE, APPMAD and UNITE in-house; UNITY and Safe Passage (BONO) with
-collaborators, using portable scanners to study brain development and ageing
-where conventional MRI is largely unavailable.
-
-**Open science**
-
-We post preprints, share analysis code and the code behind published figures,
-and release datasets openly once the study they belong to allows it.
-
-[**halflab.github.io**](https://halflab.github.io) · [Publications](https://halflab.github.io/publications/) · [Team](https://halflab.github.io/team/) · [Get in touch](https://halflab.github.io/team/)
+[Research](https://halflab.github.io/research/) · [Publications](https://halflab.github.io/publications/) · [Team](https://halflab.github.io/team/) · [Resources](https://halflab.github.io/resources/)
